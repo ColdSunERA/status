@@ -4,17 +4,17 @@
     "url": "https://www.resetera.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.resetera.com.ico",
     "slug": "reset-era",
-    "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "97.59%",
-    "uptimeWeek": "95.04%",
-    "uptimeMonth": "93.25%",
-    "uptimeYear": "98.78%",
+    "status": "up",
+    "uptime": "99.73%",
+    "uptimeDay": "82.52%",
+    "uptimeWeek": "92.89%",
+    "uptimeMonth": "93.06%",
+    "uptimeYear": "98.73%",
     "time": 222,
-    "timeDay": 90,
-    "timeWeek": 164,
-    "timeMonth": 166,
-    "timeYear": 214,
+    "timeDay": 122,
+    "timeWeek": 166,
+    "timeMonth": 170,
+    "timeYear": 213,
     "dailyMinutesDown": {
       "2026-04-10": 57,
       "2026-04-22": 120,
@@ -32,7 +32,7 @@
       "2026-11-26": 53,
       "2026-12-09": 45,
       "2026-12-13": 465,
-      "2026-12-17": 35
+      "2026-12-17": 252
     }
   },
   {
@@ -52,7 +52,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 215,
+      "2026-12-17": 433,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
