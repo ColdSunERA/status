@@ -4,16 +4,16 @@
     "url": "https://www.resetera.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.resetera.com.ico",
     "slug": "reset-era",
-    "status": "down",
-    "uptime": "99.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "93.90%",
-    "uptimeMonth": "93.42%",
-    "uptimeYear": "98.68%",
-    "time": 219,
-    "timeDay": 113,
-    "timeWeek": 153,
-    "timeMonth": 165,
+    "status": "up",
+    "uptime": "99.71%",
+    "uptimeDay": "73.83%",
+    "uptimeWeek": "90.99%",
+    "uptimeMonth": "93.14%",
+    "uptimeYear": "98.61%",
+    "time": 218,
+    "timeDay": 119,
+    "timeWeek": 146,
+    "timeMonth": 162,
     "timeYear": 212,
     "dailyMinutesDown": {
       "2026-04-10": 57,
@@ -34,7 +34,7 @@
       "2026-12-13": 465,
       "2026-12-17": 252,
       "2026-12-18": 279,
-      "2026-12-20": 0
+      "2026-12-20": 377
     }
   },
   {
@@ -43,7 +43,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ego.ninja.ico",
     "slug": "ego-ninja",
     "status": "down",
-    "uptime": "45.81%",
+    "uptime": "45.80%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -54,7 +54,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 510,
+      "2026-12-20": 887,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
