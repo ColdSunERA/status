@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.76%",
     "uptimeYear": "98.61%",
-    "time": 216,
-    "timeDay": 262,
-    "timeWeek": 209,
-    "timeMonth": 180,
+    "time": 217,
+    "timeDay": 253,
+    "timeWeek": 215,
+    "timeMonth": 182,
     "timeYear": 211,
     "dailyMinutesDown": {
       "2026-04-10": 57,
@@ -43,7 +43,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ego.ninja.ico",
     "slug": "ego-ninja",
     "status": "down",
-    "uptime": "45.46%",
+    "uptime": "45.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -54,7 +54,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 237,
+      "2027-01-01": 250,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -417,8 +418,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
